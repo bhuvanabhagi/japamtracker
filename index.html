@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>🌸 Japam Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="bg1"></div>
+<div class="bg2"></div>
+
+<!-- ================= HEADER ================= -->
+
+<header>
+
+    <div class="logo">
+
+        <img src="assets/lotus.jpg" alt="Lotus">
+
+        <div>
+
+            <h1>Japam Tracker</h1>
+
+            <p>One Chant At A Time 🌸</p>
+
+        </div>
+
+    </div>
+
+    <button id="themeBtn">
+
+        🌙
+
+    </button>
+
+</header>
+
+<!-- ================= MAIN ================= -->
+
+<main>
+
+<!-- ================= GREETING ================= -->
+
+<section class="card greeting">
+
+    <div>
+
+        <h2 id="greeting">
+
+            Good Morning 🌸
+
+        </h2>
+
+        <p id="todayDate">
+
+            July 4, 2026
+
+        </p>
+
+    </div>
+
+    <div id="clock">
+
+        10:30 AM
+
+    </div>
+
+</section>
+
+<!-- ================= DASHBOARD ================= -->
+
+<section class="dashboard">
+
+    <div class="card box">
+
+        <p>Current Set</p>
+
+        <h2 id="currentSet">
+
+            1 / 24
+
+        </h2>
+
+    </div>
+
+    <div class="card box">
+
+        <p>Current Chant</p>
+
+        <h2 id="currentChant">
+
+            0 / 108
+
+        </h2>
+
+    </div>
+
+    <div class="card box">
+
+        <p>Today's Goal</p>
+
+        <h2 id="goalSets">
+
+            24 Sets
+
+        </h2>
+
+        <small id="goalChants">
+
+            2592 Chants
+
+        </small>
+
+    </div>
+
+</section>
+
+<!-- ================= COUNTER ================= -->
+
+<section class="card counter">
+
+    <button id="minusBtn">
+
+        −
+
+    </button>
+
+    <div>
+
+        <span>Current Count</span>
+
+        <h1 id="chantCount">
+
+            0
+
+        </h1>
+
+        <small>
+
+            Tap after every chant
+
+        </small>
+
+    </div>
+
+    <button id="plusBtn">
+
+        +
+
+    </button>
+
+</section>
+
+<!-- ================= NAVIGATION ================= -->
+
+<section class="navigation">
+
+    <button id="prevSet">
+
+        ← Previous
+
+    </button>
+
+    <button id="nextSet">
+
+        Next →
+
+    </button>
+
+</section>
+
+<!-- ================= PROGRESS ================= -->
+
+<section class="card progress">
+
+    <div class="progressTop">
+
+        <h3>Today's Progress</h3>
+
+        <span id="progressPercent">
+
+            0%
+
+        </span>
+
+    </div>
+
+    <div class="progressBar">
+
+        <div id="progressFill"></div>
+
+    </div>
+
+    <div class="progressInfo">
+
+        <p>
+
+            Sets :
+
+            <span id="setProgress">
+
+                0 / 24
+
+            </span>
+
+        </p>
+
+        <p>
+
+            Chants :
+
+            <span id="chantProgress">
+
+                0 / 2592
+
+            </span>
+
+        </p>
+
+        <p>
+
+            Remaining :
+
+            <span id="remaining">
+
+                2592
+
+            </span>
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ================= STATISTICS ================= -->
+
+<section class="stats">
+        <div class="card stat">
+
+        <h3>Today's Sets</h3>
+
+        <h2 id="todaySets">
+
+            0
+
+        </h2>
+
+    </div>
+
+    <div class="card stat">
+
+        <h3>Today's Chants</h3>
+
+        <h2 id="todayChants">
+
+            0
+
+        </h2>
+
+    </div>
+
+    <div class="card stat">
+
+        <h3>Lifetime Sets</h3>
+
+        <h2 id="lifeSets">
+
+            0
+
+        </h2>
+
+    </div>
+
+    <div class="card stat">
+
+        <h3>Lifetime Chants</h3>
+
+        <h2 id="lifeChants">
+
+            0
+
+        </h2>
+
+    </div>
+
+</section>
+
+<!-- ================= STREAK ================= -->
+
+<section class="card streak">
+
+    <div class="fire">
+
+        🔥
+
+    </div>
+
+    <div>
+
+        <h2>
+
+            Current Streak
+
+        </h2>
+
+        <h1 id="streak">
+
+            0 Days
+
+        </h1>
+
+    </div>
+
+</section>
+
+<!-- ================= CALENDAR ================= -->
+
+<section class="card calendar">
+
+    <h2>
+
+        📅 Monthly Progress
+
+    </h2>
+
+    <div class="calendarHeader">
+
+        <button id="prevMonth">
+
+            ◀
+
+        </button>
+
+        <span id="monthName">
+
+            July 2026
+
+        </span>
+
+        <button id="nextMonth">
+
+            ▶
+
+        </button>
+
+    </div>
+
+    <div class="weekdays">
+
+        <span>Sun</span>
+        <span>Mon</span>
+        <span>Tue</span>
+        <span>Wed</span>
+        <span>Thu</span>
+        <span>Fri</span>
+        <span>Sat</span>
+
+    </div>
+
+    <div id="calendarGrid"
+         class="calendarGrid">
+
+    </div>
+
+    <div class="legend">
+
+        <div>
+
+            <span class="green"></span>
+
+            Completed
+
+        </div>
+
+        <div>
+
+            <span class="yellow"></span>
+
+            Partial
+
+        </div>
+
+        <div>
+
+            <span class="gray"></span>
+
+            No Activity
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= HISTORY ================= -->
+
+<section class="card history">
+
+    <div class="titleRow">
+
+        <h2>
+
+            📖 History
+
+        </h2>
+
+        <button id="clearHistory">
+
+            Clear
+
+        </button>
+
+    </div>
+
+    <div id="historyList">
+
+    </div>
+
+</section>
+
+<!-- ================= SETTINGS ================= -->
+
+<section class="card settings">
+
+    <h2>
+
+        ⚙️ Settings
+
+    </h2>
+
+    <div class="setting">
+
+        <label>
+
+            Daily Goal
+
+        </label>
+
+        <select id="goalSelect">
+
+            <option>8</option>
+            <option>16</option>
+            <option selected>24</option>
+            <option>32</option>
+            <option>48</option>
+            <option>64</option>
+
+        </select>
+
+    </div>
+
+    <div class="setting">
+
+        <label>
+
+            Beads Per Set
+
+        </label>
+
+        <input
+            id="beadsInput"
+            type="number"
+            value="108">
+
+    </div>
+
+    <div class="setting">
+
+        <label>
+
+            Bell Sound
+
+        </label>
+
+        <input
+            id="soundToggle"
+            type="checkbox"
+            checked>
+
+    </div>
+
+    <div class="setting">
+
+        <label>
+
+            Vibration
+
+        </label>
+
+        <input
+            id="vibrationToggle"
+            type="checkbox"
+            checked>
+
+    </div>
+
+    <button id="resetToday"
+            class="danger">
+
+        Reset Today's Progress
+
+    </button>
+
+</section>
+
+<!-- ================= SUCCESS POPUP ================= -->
+
+<div id="successPopup"
+     class="popup">
+
+    <div class="popupContent">
+
+        <h1>
+
+            🎉
+
+        </h1>
+
+        <h2>
+
+            Today's Japam Completed
+
+        </h2>
+
+        <p>
+
+            May peace and devotion always stay with you.
+
+        </p>
+
+        <button id="closePopup">
+
+            Continue
+
+        </button>
+
+    </div>
+
+</div>
+
+<!-- ================= AUDIO ================= -->
+
+<audio id="bell">
+
+    <source
+        src="assets/bell.mp3"
+        type="audio/mpeg">
+
+</audio>
+
+</main>
+
+<footer>
+
+    🌸 Japam Tracker • Stay Consistent • One Chant At A Time
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

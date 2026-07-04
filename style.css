@@ -1,0 +1,1438 @@
+/*=================================================
+        JAPAM TRACKER
+        STYLE.CSS
+        PART 1
+==================================================*/
+
+/*=============== RESET ===============*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f5f7ff;
+    color:#222;
+    transition:.35s;
+    overflow-x:hidden;
+    min-height:100vh;
+}
+
+/*=============== DARK MODE ===============*/
+
+body.dark{
+    background:#111827;
+    color:#f3f4f6;
+}
+
+/*=============== BACKGROUND ===============*/
+
+.bg1,
+.bg2{
+    position:fixed;
+    border-radius:50%;
+    filter:blur(120px);
+    z-index:-1;
+    opacity:.45;
+}
+
+.bg1{
+    width:320px;
+    height:320px;
+    background:#a78bfa;
+    top:-120px;
+    left:-80px;
+}
+
+.bg2{
+    width:350px;
+    height:350px;
+    background:#60a5fa;
+    right:-120px;
+    bottom:-120px;
+}
+
+/*=============== HEADER ===============*/
+
+header{
+
+    width:min(1100px,92%);
+    margin:25px auto;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+}
+
+.logo{
+
+    display:flex;
+    align-items:center;
+    gap:15px;
+
+}
+
+.logo img{
+
+    width:60px;
+    height:60px;
+    object-fit:contain;
+
+}
+
+.logo h1{
+
+    font-size:1.9rem;
+
+}
+
+.logo p{
+
+    color:#666;
+    font-size:.9rem;
+
+}
+
+body.dark .logo p{
+
+    color:#cbd5e1;
+
+}
+
+/*=============== THEME BUTTON ===============*/
+
+#themeBtn{
+
+    width:52px;
+    height:52px;
+
+    border:none;
+
+    border-radius:50%;
+
+    font-size:1.2rem;
+
+    cursor:pointer;
+
+    background:white;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.1);
+
+    transition:.3s;
+
+}
+
+body.dark #themeBtn{
+
+    background:#1f2937;
+    color:white;
+
+}
+
+#themeBtn:hover{
+
+    transform:translateY(-3px);
+
+}
+
+/*=============== MAIN ===============*/
+
+main{
+
+    width:min(1100px,92%);
+    margin:auto;
+
+}
+
+/*=============== CARD ===============*/
+
+.card{
+
+    background:rgba(255,255,255,.65);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.4);
+
+    border-radius:24px;
+
+    padding:25px;
+
+    margin-bottom:25px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-4px);
+
+}
+
+body.dark .card{
+
+    background:rgba(31,41,55,.65);
+
+    border-color:rgba(255,255,255,.08);
+
+}
+
+/*=============== GREETING ===============*/
+
+.greeting{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+#greeting{
+
+    font-size:2rem;
+
+    margin-bottom:8px;
+
+}
+
+#todayDate{
+
+    color:#666;
+
+}
+
+body.dark #todayDate{
+
+    color:#cbd5e1;
+
+}
+
+#clock{
+
+    font-size:1.8rem;
+
+    font-weight:600;
+
+    color:#6366f1;
+
+}
+
+/*=============== DASHBOARD ===============*/
+
+.dashboard{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:20px;
+
+    margin-bottom:25px;
+
+}
+
+.box{
+
+    text-align:center;
+
+}
+
+.box p{
+
+    color:#777;
+
+    margin-bottom:10px;
+
+}
+
+body.dark .box p{
+
+    color:#cbd5e1;
+
+}
+
+.box h2{
+
+    font-size:2rem;
+
+    color:#6366f1;
+
+}
+
+.box small{
+
+    display:block;
+
+    margin-top:8px;
+
+    color:#666;
+
+}
+
+body.dark .box small{
+
+    color:#cbd5e1;
+
+}
+
+/*=============== BUTTONS ===============*/
+
+button{
+
+    font-family:inherit;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    transform:translateY(-2px);
+
+}
+
+button:active{
+
+    transform:scale(.96);
+
+}
+
+/*=============== RESPONSIVE ===============*/
+
+@media(max-width:768px){
+
+    header{
+
+        flex-direction:column;
+        gap:20px;
+
+    }
+
+    .greeting{
+
+        flex-direction:column;
+        align-items:flex-start;
+        gap:15px;
+
+    }
+
+    .dashboard{
+
+        grid-template-columns:1fr;
+
+    }
+
+    #greeting{
+
+        font-size:1.6rem;
+
+    }
+
+    #clock{
+
+        font-size:1.5rem;
+
+    }
+
+}
+/*=================================================
+        STYLE.CSS
+        PART 2
+        Counter + Navigation + Progress
+==================================================*/
+
+/*=============== COUNTER ===============*/
+
+.counter{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:30px;
+
+    text-align:center;
+
+}
+
+.counter h1{
+
+    font-size:5rem;
+
+    color:#6366f1;
+
+    margin:12px 0;
+
+}
+
+.counter span{
+
+    color:#777;
+
+    font-size:.95rem;
+
+}
+
+.counter small{
+
+    color:#999;
+
+}
+
+body.dark .counter span,
+body.dark .counter small{
+
+    color:#cbd5e1;
+
+}
+
+/*=============== PLUS & MINUS ===============*/
+
+#plusBtn,
+#minusBtn{
+
+    width:95px;
+    height:95px;
+
+    border:none;
+
+    border-radius:50%;
+
+    font-size:2.7rem;
+
+    color:white;
+
+    font-weight:bold;
+
+    box-shadow:0 12px 25px rgba(0,0,0,.15);
+
+}
+
+#plusBtn{
+
+    background:linear-gradient(135deg,#4CAF50,#2E7D32);
+
+}
+
+#minusBtn{
+
+    background:linear-gradient(135deg,#EF5350,#C62828);
+
+}
+
+#plusBtn:hover,
+#minusBtn:hover{
+
+    transform:translateY(-4px);
+
+}
+
+#plusBtn:active,
+#minusBtn:active{
+
+    transform:scale(.94);
+
+}
+
+/*=============== NAVIGATION ===============*/
+
+.navigation{
+
+    display:flex;
+
+    gap:18px;
+
+    margin-bottom:25px;
+
+}
+
+.navigation button{
+
+    flex:1;
+
+    border:none;
+
+    border-radius:18px;
+
+    background:#6366f1;
+
+    color:white;
+
+    padding:16px;
+
+    font-size:1rem;
+
+    font-weight:600;
+
+    box-shadow:0 8px 18px rgba(99,102,241,.25);
+
+}
+
+.navigation button:hover{
+
+    background:#4f46e5;
+
+}
+
+/*=============== PROGRESS CARD ===============*/
+
+.progress{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:22px;
+
+}
+
+.progressTop{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+.progressTop h3{
+
+    font-size:1.3rem;
+
+}
+
+#progressPercent{
+
+    font-size:1.4rem;
+
+    color:#6366f1;
+
+    font-weight:700;
+
+}
+
+/*=============== PROGRESS BAR ===============*/
+
+.progressBar{
+
+    width:100%;
+
+    height:20px;
+
+    background:#e5e7eb;
+
+    border-radius:50px;
+
+    overflow:hidden;
+
+}
+
+body.dark .progressBar{
+
+    background:#374151;
+
+}
+
+#progressFill{
+
+    width:0%;
+
+    height:100%;
+
+    border-radius:50px;
+
+    background:linear-gradient(
+        90deg,
+        #6366f1,
+        #60a5fa,
+        #4CAF50
+    );
+
+    transition:width .5s ease;
+
+}
+
+/*=============== PROGRESS INFO ===============*/
+
+.progressInfo{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:18px;
+
+}
+
+.progressInfo p{
+
+    text-align:center;
+
+    padding:18px;
+
+    border-radius:16px;
+
+    background:rgba(99,102,241,.08);
+
+    font-weight:500;
+
+}
+
+body.dark .progressInfo p{
+
+    background:rgba(255,255,255,.05);
+
+}
+
+.progressInfo span{
+
+    display:block;
+
+    margin-top:8px;
+
+    font-size:1.2rem;
+
+    color:#6366f1;
+
+    font-weight:700;
+
+}
+
+/*=============== RESPONSIVE ===============*/
+
+@media(max-width:768px){
+
+    .counter{
+
+        flex-direction:column;
+
+    }
+
+    .counter h1{
+
+        font-size:4rem;
+
+    }
+
+    #plusBtn,
+    #minusBtn{
+
+        width:85px;
+        height:85px;
+
+        font-size:2.3rem;
+
+    }
+
+    .navigation{
+
+        flex-direction:column;
+
+    }
+
+    .progressInfo{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+@media(max-width:480px){
+
+    .counter h1{
+
+        font-size:3.4rem;
+
+    }
+
+    #plusBtn,
+    #minusBtn{
+
+        width:75px;
+        height:75px;
+
+        font-size:2rem;
+
+    }
+
+    .progressTop{
+
+        flex-direction:column;
+
+        gap:10px;
+
+        align-items:flex-start;
+
+    }
+
+}
+/*=================================================
+        STYLE.CSS
+        PART 3
+        Statistics • Streak • Calendar • History
+==================================================*/
+
+/*=============== STATISTICS ===============*/
+
+.stats{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    margin-bottom:25px;
+
+}
+
+.stat{
+
+    text-align:center;
+
+}
+
+.stat h3{
+
+    font-size:.95rem;
+    color:#777;
+    margin-bottom:12px;
+
+}
+
+body.dark .stat h3{
+
+    color:#cbd5e1;
+
+}
+
+.stat h2{
+
+    font-size:2.2rem;
+    color:#6366f1;
+
+}
+
+.stat:hover{
+
+    transform:translateY(-5px);
+
+}
+
+/*=============== STREAK ===============*/
+
+.streak{
+
+    display:flex;
+    align-items:center;
+    gap:20px;
+
+}
+
+.fire{
+
+    width:90px;
+    height:90px;
+
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:3rem;
+
+    background:linear-gradient(135deg,#FFB74D,#FB8C00);
+
+    color:white;
+
+    box-shadow:0 12px 28px rgba(251,140,0,.35);
+
+}
+
+.streak h1{
+
+    margin-top:6px;
+    color:#FB8C00;
+    font-size:2.4rem;
+
+}
+
+/*=============== CALENDAR ===============*/
+
+.calendar h2{
+
+    margin-bottom:20px;
+
+}
+
+.calendarHeader{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    margin-bottom:18px;
+
+}
+
+.calendarHeader button{
+
+    width:42px;
+    height:42px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#6366f1;
+
+    color:white;
+
+    font-size:1rem;
+
+}
+
+#monthName{
+
+    font-size:1.2rem;
+    font-weight:600;
+
+}
+
+.weekdays{
+
+    display:grid;
+    grid-template-columns:repeat(7,1fr);
+
+    margin-bottom:10px;
+
+    text-align:center;
+
+    font-weight:600;
+
+    color:#777;
+
+}
+
+body.dark .weekdays{
+
+    color:#cbd5e1;
+
+}
+
+.calendarGrid{
+
+    display:grid;
+    grid-template-columns:repeat(7,1fr);
+
+    gap:10px;
+
+}
+
+.calendarGrid div{
+
+    aspect-ratio:1;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    border-radius:14px;
+
+    background:#f3f4f6;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+body.dark .calendarGrid div{
+
+    background:#374151;
+
+}
+
+.calendarGrid div:hover{
+
+    transform:scale(1.06);
+
+}
+
+/* Calendar Status */
+
+.completed{
+
+    background:#4CAF50 !important;
+    color:white;
+
+}
+
+.partial{
+
+    background:#FBC02D !important;
+    color:#222;
+
+}
+
+.empty{
+
+    background:#d1d5db !important;
+
+}
+
+.today{
+
+    outline:3px solid #6366f1;
+
+}
+
+/*=============== LEGEND ===============*/
+
+.legend{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:25px;
+
+    margin-top:20px;
+
+    flex-wrap:wrap;
+
+}
+
+.legend div{
+
+    display:flex;
+    align-items:center;
+    gap:8px;
+
+    font-size:.9rem;
+
+}
+
+.legend span{
+
+    width:16px;
+    height:16px;
+
+    border-radius:50%;
+
+    display:inline-block;
+
+}
+
+.green{
+
+    background:#4CAF50;
+
+}
+
+.yellow{
+
+    background:#FBC02D;
+
+}
+
+.gray{
+
+    background:#cbd5e1;
+
+}
+
+/*=============== HISTORY ===============*/
+
+.history .titleRow{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    margin-bottom:20px;
+
+}
+
+#clearHistory{
+
+    border:none;
+
+    padding:10px 16px;
+
+    border-radius:12px;
+
+    background:#ef4444;
+
+    color:white;
+
+    font-weight:600;
+
+}
+
+#historyList{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:12px;
+
+}
+
+.historyItem{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:15px 18px;
+
+    border-radius:14px;
+
+    background:rgba(99,102,241,.08);
+
+}
+
+body.dark .historyItem{
+
+    background:rgba(255,255,255,.05);
+
+}
+
+.historyItem strong{
+
+    color:#6366f1;
+
+}
+
+/*=============== RESPONSIVE ===============*/
+
+@media(max-width:768px){
+
+    .streak{
+
+        flex-direction:column;
+        text-align:center;
+
+    }
+
+    .fire{
+
+        width:75px;
+        height:75px;
+
+        font-size:2.4rem;
+
+    }
+
+    .calendarGrid{
+
+        gap:6px;
+
+    }
+
+    .calendarGrid div{
+
+        font-size:.85rem;
+
+    }
+
+}
+
+@media(max-width:500px){
+
+    .stats{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .weekdays{
+
+        font-size:.75rem;
+
+    }
+
+    .calendarGrid div{
+
+        border-radius:10px;
+
+        font-size:.8rem;
+
+    }
+
+    .legend{
+
+        gap:12px;
+
+        font-size:.8rem;
+
+    }
+
+}
+/*=================================================
+        STYLE.CSS
+        PART 4
+        Settings • Popup • Footer • Animations
+==================================================*/
+
+/*=============== SETTINGS ===============*/
+
+.settings h2{
+
+    margin-bottom:25px;
+
+}
+
+.setting{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:20px;
+
+    margin-bottom:20px;
+
+}
+
+.setting label{
+
+    font-weight:500;
+
+}
+
+.setting select,
+.setting input[type="number"]{
+
+    width:150px;
+
+    padding:12px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:12px;
+
+    background:#eef2ff;
+
+    font-family:inherit;
+
+    font-size:.95rem;
+
+}
+
+body.dark .setting select,
+body.dark .setting input[type="number"]{
+
+    background:#374151;
+
+    color:white;
+
+}
+
+.setting input[type="checkbox"]{
+
+    transform:scale(1.3);
+
+    cursor:pointer;
+
+}
+
+/*=============== DANGER BUTTON ===============*/
+
+.danger{
+
+    width:100%;
+
+    margin-top:10px;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:#ef4444;
+
+    color:white;
+
+    font-size:1rem;
+
+    font-weight:600;
+
+}
+
+.danger:hover{
+
+    background:#dc2626;
+
+}
+
+/*=============== POPUP ===============*/
+
+.popup{
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.45);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transition:.3s;
+
+    z-index:1000;
+
+}
+
+.popup.show{
+
+    opacity:1;
+
+    visibility:visible;
+
+}
+
+.popupContent{
+
+    width:min(420px,90%);
+
+    background:white;
+
+    border-radius:25px;
+
+    padding:35px;
+
+    text-align:center;
+
+    animation:popupScale .35s ease;
+
+}
+
+body.dark .popupContent{
+
+    background:#1f2937;
+
+}
+
+.popupContent h1{
+
+    font-size:4rem;
+
+    margin-bottom:10px;
+
+}
+
+.popupContent h2{
+
+    margin-bottom:15px;
+
+    color:#4CAF50;
+
+}
+
+.popupContent p{
+
+    margin-bottom:25px;
+
+    color:#666;
+
+}
+
+body.dark .popupContent p{
+
+    color:#cbd5e1;
+
+}
+
+.popupContent button{
+
+    border:none;
+
+    padding:14px 28px;
+
+    border-radius:14px;
+
+    background:#6366f1;
+
+    color:white;
+
+    font-weight:600;
+
+}
+
+/*=============== FOOTER ===============*/
+
+footer{
+
+    text-align:center;
+
+    padding:25px;
+
+    color:#777;
+
+    font-size:.9rem;
+
+}
+
+body.dark footer{
+
+    color:#cbd5e1;
+
+}
+
+/*=============== ANIMATIONS ===============*/
+
+@keyframes popupScale{
+
+    from{
+
+        transform:scale(.7);
+
+        opacity:0;
+
+    }
+
+    to{
+
+        transform:scale(1);
+
+        opacity:1;
+
+    }
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        transform:translateY(20px);
+
+        opacity:0;
+
+    }
+
+    to{
+
+        transform:translateY(0);
+
+        opacity:1;
+
+    }
+
+}
+
+.card{
+
+    animation:fadeUp .5s ease;
+
+}
+
+/* Progress Animation */
+
+#progressFill{
+
+    transition:width .5s ease;
+
+}
+
+/*=============== SCROLLBAR ===============*/
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#6366f1;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:transparent;
+
+}
+
+/*=============== MOBILE ===============*/
+
+@media(max-width:768px){
+
+    .setting{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+    }
+
+    .setting select,
+    .setting input[type="number"]{
+
+        width:100%;
+
+    }
+
+    .popupContent{
+
+        padding:25px;
+
+    }
+
+    .popupContent h1{
+
+        font-size:3rem;
+
+    }
+
+}
+
+@media(max-width:480px){
+
+    footer{
+
+        font-size:.8rem;
+
+        padding:18px;
+
+    }
+
+}
